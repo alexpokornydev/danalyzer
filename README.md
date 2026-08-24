@@ -24,7 +24,7 @@ It recursively scans directories and provides useful information about the files
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/danalyzer.git
+git clone https://github.com/alexpokornydev/danalyzer.git
 cd danalyzer
 ```
 
